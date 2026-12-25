@@ -22,6 +22,6 @@ jobs:
           repository: ${{ github.event.pull_request.head.repo.full_name }}
 
       - name: Generate module diff ( ⭐ 🔍 Expand here to see the diff ⭐)
-        uses: bazelbuild/continuous-integration/actions/bcr-pr-reviewer@028b90080584ad1fbc600e647a1b801337c0abf3
+        uses: bazelbuild/continuous-integration/actions/bcr-pr-reviewer@c075f51e04c1055940a3b07ac6db25a38af9da27
         with:
           action-type: diff_module
